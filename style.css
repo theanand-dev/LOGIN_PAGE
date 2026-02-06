@@ -1,7 +1,7 @@
 body {
 margin:0;
 font-family:Arial;
-background:#111;
+background: url("https://images.indianexpress.com/2023/07/Chandigarh-University.jpg?w=1600") no-repeat center center/cover;
 height:100vh;
 display:flex;
 justify-content:center;
