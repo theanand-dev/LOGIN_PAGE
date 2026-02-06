@@ -1,16 +1,20 @@
-document.getElementById("loginForm").addEventListener("submit", function(e) {
-  e.preventDefault();
+function login(){
 
-  const username = document.getElementById("username").value;
-  const password = document.getElementById("password").value;
-  const message = document.getElementById("message");
+let user = document.getElementById("user").value;
+let pass = document.getElementById("pass").value;
+let msg = document.getElementById("msg");
 
-  // Dummy login check
-  if (username === "admin" && password === "1234") {
-    message.style.color = "green";
-    message.textContent = "Login successful ✅";
-  } else {
-    message.style.color = "red";
-    message.textContent = "Invalid username or password ❌";
-  }
-});
+if(user==="anand" && pass==="1234"){
+msg.style.color="green";
+msg.innerHTML="Login Successful ✅";
+
+// fake redirect
+setTimeout(()=>{
+window.location.href="https://google.com";
+},1500);
+
+}else{
+msg.style.color="red";
+msg.innerHTML="Wrong Credentials ❌";
+}
+}
